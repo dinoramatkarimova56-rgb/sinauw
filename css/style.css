@@ -24,6 +24,12 @@ a {
 
 body {
   font-family: 'inter', sans-serif;
+  background: var(--body);
+}
+
+button {
+  border: none;
+  cursor: pointer;
 }
 
 .container {
@@ -33,8 +39,62 @@ body {
   padding: 0 15px;
 }
 
-
-body {
-  font-family: 'Inter', sans-serif;
+.flex {
+  display: flex;
 }
 
+.btn {
+  background: var(--primary);
+  font-weight: 700;
+  color: white;
+  padding: 12px 32px;
+  border-radius: 6px;
+}
+
+/* ================================================================nav start==================================================== */
+.nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__left {
+column-gap: 148px;
+align-items: center;
+}
+
+
+.nav__link {
+  color: var(--text);
+  padding: 31px 22px;
+  display: block;
+}
+
+.nav__link:hover {
+  color: white;
+}
+
+
+.nav__right {
+  align-items: center;
+  color: white;
+  
+}
+
+.nav__right select {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+
+.nav__right select option {
+  background: var(--body);
+}
+
+
+
+.nav__btn {
+  margin-left: 31px;
+}
